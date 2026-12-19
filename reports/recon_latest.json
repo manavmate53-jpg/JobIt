@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T21:28:25.653176",
+  "timestamp": "2026-12-19T03:19:19.700268",
   "cycle": "6_hour_recon",
   "summary": {
     "companies_scanned": 5,
@@ -26,7 +26,7 @@
       ],
       "mx_host": "aspmx.l.google.com",
       "is_verified": true,
-      "verification_status": "250_DELIVERABLE",
+      "verification_status": "SYNTAX_AND_MX_VERIFIED",
       "linkedin_url": "https://www.linkedin.com/in/datavruti-product-lead",
       "primary_channel": "linkedin_dm",
       "confidence_score": 92
